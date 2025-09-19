@@ -1,0 +1,10 @@
+{
+    "require": {
+        "phpoffice/phpspreadsheet": "^4.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "PhpOffice\\PhpSpreadsheet\\": "includes/classes/PhpSpreadsheet/src/PhpSpreadsheet/"
+        }
+    }
+}
